@@ -1,0 +1,1 @@
+Place screenshots here (frontend UI, product list, cart) and update README with filenames.

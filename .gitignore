@@ -1,0 +1,22 @@
+# Node modules
+**/node_modules/
+node_modules/
+
+# Local sqlite db
+db.sqlite
+
+# Env files
+.env
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Build output
+frontend/build/
+
+# Editor folders
+.vscode/
+.idea/
